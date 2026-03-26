@@ -1,0 +1,186 @@
+{
+  "name": "Weekly Executive Brief",
+  "description": "Slide exécutive hebdomadaire CRM — KPIs, Insights, Focus & Recommandation",
+  "logoUrl": "https://raw.githubusercontent.com/USERNAME/REPO-NAME/main/logo.png",
+  "organization": "Your Organization",
+  "supportUrl": "https://github.com/USERNAME/REPO-NAME/issues",
+  "privacyPolicyUrl": "https://github.com/USERNAME/REPO-NAME",
+  "packageUrl": "https://USERNAME.github.io/REPO-NAME/",
+  "components": [
+    {
+      "id": "weeklyExecutiveBrief",
+      "name": "Weekly Executive Brief",
+      "description": "Vue CRM hebdomadaire sous forme de slide exécutive interactive",
+      "iconUrl": "https://raw.githubusercontent.com/USERNAME/REPO-NAME/main/logo.png",
+      "resource": {
+        "js": "https://USERNAME.github.io/REPO-NAME/index.js"
+      },
+      "data": [
+        {
+          "id": "concepts",
+          "label": "Données CRM hebdomadaires",
+          "elements": [
+            {
+              "id": "week",
+              "label": "Semaine",
+              "type": "DIMENSION",
+              "options": {
+                "min": 1,
+                "max": 1
+              }
+            },
+            {
+              "id": "headline",
+              "label": "Headline (insight principal)",
+              "type": "DIMENSION",
+              "options": {
+                "min": 0,
+                "max": 1
+              }
+            },
+            {
+              "id": "insight_performance",
+              "label": "Insight Performance",
+              "type": "DIMENSION",
+              "options": {
+                "min": 0,
+                "max": 1
+              }
+            },
+            {
+              "id": "insight_risk",
+              "label": "Insight Risques",
+              "type": "DIMENSION",
+              "options": {
+                "min": 0,
+                "max": 1
+              }
+            },
+            {
+              "id": "insight_watch",
+              "label": "Insight À surveiller",
+              "type": "DIMENSION",
+              "options": {
+                "min": 0,
+                "max": 1
+              }
+            },
+            {
+              "id": "top_focus",
+              "label": "TOP Focus",
+              "type": "DIMENSION",
+              "options": {
+                "min": 0,
+                "max": 1
+              }
+            },
+            {
+              "id": "flop_focus",
+              "label": "FLOP Focus",
+              "type": "DIMENSION",
+              "options": {
+                "min": 0,
+                "max": 1
+              }
+            },
+            {
+              "id": "recommendation",
+              "label": "Recommandation",
+              "type": "DIMENSION",
+              "options": {
+                "min": 0,
+                "max": 1
+              }
+            },
+            {
+              "id": "kpi_ca",
+              "label": "CA (valeur)",
+              "type": "METRIC",
+              "options": {
+                "min": 0,
+                "max": 1
+              }
+            },
+            {
+              "id": "delta_ca",
+              "label": "Delta CA (%)",
+              "type": "METRIC",
+              "options": {
+                "min": 0,
+                "max": 1
+              }
+            },
+            {
+              "id": "kpi_cvr",
+              "label": "CVR (valeur)",
+              "type": "METRIC",
+              "options": {
+                "min": 0,
+                "max": 1
+              }
+            },
+            {
+              "id": "delta_cvr",
+              "label": "Delta CVR (%)",
+              "type": "METRIC",
+              "options": {
+                "min": 0,
+                "max": 1
+              }
+            },
+            {
+              "id": "kpi_volume",
+              "label": "Volume (valeur)",
+              "type": "METRIC",
+              "options": {
+                "min": 0,
+                "max": 1
+              }
+            },
+            {
+              "id": "delta_volume",
+              "label": "Delta Volume (%)",
+              "type": "METRIC",
+              "options": {
+                "min": 0,
+                "max": 1
+              }
+            }
+          ]
+        }
+      ],
+      "style": [
+        {
+          "id": "appearance",
+          "label": "Apparence",
+          "elements": [
+            {
+              "id": "accentColor",
+              "label": "Couleur accent",
+              "type": "FILL_COLOR",
+              "defaultValue": "#111111"
+            },
+            {
+              "id": "showRecommendation",
+              "label": "Afficher recommandation",
+              "type": "CHECKBOX",
+              "defaultValue": true
+            },
+            {
+              "id": "showFocus",
+              "label": "Afficher Focus TOP/FLOP",
+              "type": "CHECKBOX",
+              "defaultValue": true
+            },
+            {
+              "id": "compactMode",
+              "label": "Mode compact",
+              "type": "CHECKBOX",
+              "defaultValue": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
